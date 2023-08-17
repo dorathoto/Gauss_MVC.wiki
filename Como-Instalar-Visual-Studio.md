@@ -21,15 +21,11 @@ O instalador permitirá que você selecione as "cargas de trabalho" (workloads) 
 Além disso, você pode escolher componentes opcionais que deseja instalar.
 Porém para nosso curso iremos utilizar apenas conforme imagem
 
-## Passo 4: Personalização Adicional (Opcional)
-
-O instalador também oferece opções de personalização adicionais, como a localização da instalação e os temas de cores da interface.
-
-## Passo 5: Instalação
+## Passo 4: Instalação
 
 Após escolher as cargas de trabalho e componentes desejados, clique no botão "Instalar" para iniciar o processo de instalação. O instalador baixará os arquivos necessários e realizará a instalação automaticamente.
 
-## Passo 6: Configuração Inicial
+## Passo 5: Configuração Inicial
 
 Após a conclusão da instalação, o Visual Studio 2022 Community será iniciado. Você pode fazer login com uma conta Microsoft ou criar uma nova conta.
 
