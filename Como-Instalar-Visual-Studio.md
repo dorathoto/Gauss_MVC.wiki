@@ -6,7 +6,7 @@ O Visual Studio 2022 Community é uma poderosa ferramenta de desenvolvimento int
 
 Acesse o site oficial da Microsoft para fazer o download do Visual Studio 2022 Community. Você pode encontrar o instalador no seguinte link:
 
-[Download do Visual Studio 2022 Community](https://visualstudio.microsoft.com/visual-studio-2022-download/)
+[Download do Visual Studio 2022 Community](https://visualstudio.microsoft.com/pt-br/downloads/)
 
 ## Passo 2: Executar o Instalador
 
