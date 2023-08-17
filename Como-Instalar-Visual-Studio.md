@@ -14,9 +14,12 @@ Após o download, localize o arquivo do instalador em seu computador e execute-o
 
 ## Passo 3: Escolher Workloads (Cargas de Trabalho) e Componentes Opcionais
 
+![O que escolher no VS2022](https://github.com/dorathoto/Gauss_MVC/blob/main/imagens/VisualStudio_1.jpg)
+
 O instalador permitirá que você selecione as "cargas de trabalho" (workloads) que deseja instalar. As cargas de trabalho são conjuntos de ferramentas e componentes que atendem a diferentes tipos de desenvolvimento, como desenvolvimento web, desktop, móvel, etc. Selecione as cargas de trabalho relevantes para o seu projeto.
 
 Além disso, você pode escolher componentes opcionais que deseja instalar.
+Porém para nosso curso iremos utilizar apenas conforme imagem
 
 ## Passo 4: Personalização Adicional (Opcional)
 
