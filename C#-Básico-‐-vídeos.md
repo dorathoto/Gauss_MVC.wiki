@@ -1,5 +1,7 @@
 # Playlist do curso básico.
 
+Você está com dúvidas básicas, do tipo: como fazer um if? ou um for? o que é uma classe? segue os vídeos, veja abaixo o conteúdo e selecione o vídeo específico!!
+
 https://www.youtube.com/watch?v=BWOePRBPq6I&list=PLWDIW9R2A3tZPE1eyPIPc6qzp2lN2HpTY&index=1
 
 
