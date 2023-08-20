@@ -1,5 +1,9 @@
 # Como Instalar o Visual Studio 2022 Community
 
+Fiz um vídeo auxiliando, segue aqui: https://youtu.be/BWOePRBPq6I
+Esse vídeo faz parte da playlist "Curso básico C#" assita também, aqui https://github.com/dorathoto/Gauss_MVC/wiki/C%23-B%C3%A1sico-%E2%80%90-v%C3%ADdeos
+
+
 O Visual Studio 2022 Community é uma poderosa ferramenta de desenvolvimento integrado (IDE) que permite criar diversos tipos de aplicativos. Este guia irá orientá-lo através do processo de instalação do Visual Studio 2022 Community em seu computador.
 
 ## Passo 1: Download
