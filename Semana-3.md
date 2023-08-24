@@ -3,9 +3,12 @@
 Comandos migrations no powershell (CLI)
 
 ```
-dotnet ef add migrations teste
-dotnet ef update database
+dotnet ef migrations add MigracaoInicial
+dotnet ef database update
 ```
+Se der erro, verifique se está buildando se sim, atualize o CLI dotnet
+`dotnet tool install --global dotnet-ef`
+
 
 ### Vídeo 8 - conteúdo
 [Link dataannotations códigos](https://drive.google.com/file/d/1_2DTQ5sw9EYJrj5c12Qj6F140pxzGv1u/view?usp=drive_link)
