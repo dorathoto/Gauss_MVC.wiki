@@ -1,7 +1,8 @@
-# Conteúdo para Aula 27 08
+# Conteúdo para Aula 27/08
 
 -  Pq do startup.cs no curso. Falar sobre divisão(ex: JWTConfig) mostrar o Startup.cs do COI
 - _Carousel.cshtml alt=""
+- Branchs e commits por aula e semana
 - Diferenças do modo do partial
 
 ```
@@ -15,6 +16,9 @@
 
 @await Html.PartialAsync("_Carousel")
 ```
+
+Packages: Acompanhar no projeto
+
 
 
 - Item importante: 1. Criando o modelo de dominio 4' (vantagens do migration, versionamento)
@@ -32,3 +36,4 @@ dotnet add package Microsoft.EntityFrameworkCore.Designer
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer
 ```
 
+# Conteúdo aula 03/09
