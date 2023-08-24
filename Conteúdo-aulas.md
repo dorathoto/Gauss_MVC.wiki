@@ -37,3 +37,35 @@ dotnet add package Microsoft.EntityFrameworkCore.SqlServer
 ```
 
 # Conteúdo aula 03/09
+
+Comandos nunca com o PMC e sim console ou melhor Powershell
+- Falha minha coloquei o dataannotation na semana 2 e no curso dele é no vídeo 2 semana 3
+
+- No dataannotations utilizar SEMPRE {1} e {2} e não números. ex:
+
+```
+[Range(1, 999.99, ErrorMessage = "O preço deve estar entre {1} e {2}")]
+[MinLength(20, ErrorMessage = "{0} deve ter no mínimo {1} caracteres")]
+```
+
+**SQL**
+Exclusões em cascatas, evita arquivo orfã no banco de dados.
+É uma boa prática deixa-lo habilitado.
+Se quiser desabilitar modificar no contexto
+
+```
+public class MeuContexto : DbContext
+{
+    public DbSet<EntidadeA> EntidadesA { get; set; }
+    public DbSet<EntidadeB> EntidadesB { get; set; }
+
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        modelBuilder.Entity<EntidadeA>()
+            .HasMany(e => e.EntidadesB)
+            .WithOne()
+            .OnDelete(DeleteBehavior.Restrict);
+    }
+}
+```
+
