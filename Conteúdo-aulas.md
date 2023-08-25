@@ -16,6 +16,7 @@
 
 @await Html.PartialAsync("_Carousel")
 ```
+[https://learn.microsoft.com/pt-br/aspnet/core/mvc/views/partial?view=aspnetcore-7.0](https://learn.microsoft.com/pt-br/aspnet/core/mvc/views/partial?view=aspnetcore-7.0)
 
 Packages: Acompanhar no projeto
 
