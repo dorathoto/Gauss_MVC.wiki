@@ -69,3 +69,5 @@ public class MeuContexto : DbContext
 }
 ```
 
+Vídeo 11 ele faz o seed via migration, não é a melhor forma e ainda mais com a opção down dele de 'Delete  from categoria'
+
