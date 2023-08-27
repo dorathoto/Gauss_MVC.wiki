@@ -4,6 +4,9 @@
 - _Carousel.cshtml alt=""
 - Branchs e commits por aula e semana
 - Diferenças do modo do partial
+- ver observações
+- acompanhar grupo
+- explicar novamente o funcionamento. Pessoal confundiu o q era pra assistir 
 
 ```
 <partial name="_Carousel"/>
