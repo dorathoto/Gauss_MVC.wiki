@@ -23,5 +23,18 @@ Porém o método que ele explica é valido e tem algumas vantagens. Porém no m�
 ### Vídeo 12 - conteúdo
 [Populando lanches](https://drive.google.com/file/d/1_3pi7EyXuEabN3oKJZda5m0VhWTGkwEC/view?usp=drive_link)
 
-### Vídeo 16 - contúdo
+### Vídeo 16 - conteúdo
 [Registrando o repo](https://drive.google.com/file/d/1Zt-Sd94Xpo6sffUUKoKB2URK7IVu_0-B/view?usp=drive_link)
+
+# 4. NET 6 - Controllers e Views
+
+### Vídeo 2 - conteúdo
+[Ajuste List](https://drive.google.com/file/d/1aU-71qNqD9YSh6LpRspnrbzKB-dwhDSt/view?usp=drive_link)
+
+### Vídeo 3 - conteúdo
+[ViewBag](https://drive.google.com/file/d/1cMXKMvs5mRAxYMehgyQnafJcrWEdNan8/view?usp=drive_link)
+
+### Vídeo 5 - conteúdo
+[Bootstrap](https://drive.google.com/file/d/1cnkIDTNQcnTkiXUN6lL9fpjXoZTWQ1QI/view?usp=drive_link)
+
+
