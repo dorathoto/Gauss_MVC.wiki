@@ -1,0 +1,18 @@
+
+### Vídeo 9
+[Partial views](https://drive.google.com/file/d/1d4IVXM5DGhTlrf0KHRTI_xxvJBXKNo7y/view?usp=drive_link)
+
+### Vídeo 11 -  conteúdo
+[Itens carrinho](https://drive.google.com/file/d/1d0ZrOUvBaxMKksoY86UxquGv8yLm3PEC/view?usp=drive_link)
+
+### Vídeo 17
+[Carrinho](https://drive.google.com/file/d/1cU3-epw-LDAFtLMVbRNhLQkq8Rb2VVzC/view?usp=drive_link)
+
+### Vídeo 20
+[Carrinho Controller](https://drive.google.com/file/d/1bV-u7gvS_JJcl8CwCNyJoYchVkdSrx-o/view?usp=drive_link)
+
+### Vídeo 21
+[Lanches Preferidos](https://drive.google.com/file/d/1bbDia-FYcGG6zW2H_M0GH60jxTm_TKUQ/view?usp=drive_link)
+
+### Vídeo 23
+[View Component](https://drive.google.com/file/d/1aFQXCwyJMK7snqzCWBC5aTlnwR7kXX43/view?usp=drive_link)
