@@ -1,3 +1,10 @@
+# String de conexão
+
+Recomendo utilizar essa string de conexão ao invés do vídeo, deve funcionar para 90% das pessoas:
+[ver arquivo no repositório](https://github.com/dorathoto/Gauss_MVC/blob/semana3/LanchesMac/appsettings.json)
+
+Caso de algum erro, só avisar no grupo.
+
 # Vídeo 1
 
 Comandos migrations no powershell (CLI)
@@ -12,6 +19,8 @@ Se der erro, verifique se está buildando se sim, atualize o CLI dotnet
 
 ### Vídeo 8 - conteúdo
 [Link dataannotations códigos](https://drive.google.com/file/d/1_2DTQ5sw9EYJrj5c12Qj6F140pxzGv1u/view?usp=drive_link)
+
+
 
 ### Vídeo 11 - conteúdo
 [Populando categorias](https://drive.google.com/file/d/1YqTLzdIYsQy8TT61J0_5_Ch_jKZWumWI/view?usp=drive_link)
