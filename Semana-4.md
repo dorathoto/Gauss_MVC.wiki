@@ -12,7 +12,8 @@ https://www.alura.com.br/artigos/morte-a-sessao-entenda-esse-tal-de-stateless-se
 
 
 ### Vídeo 17
-[Carrinho](https://drive.google.com/file/d/1cU3-epw-LDAFtLMVbRNhLQkq8Rb2VVzC/view?usp=drive_link)
+[Carrinho arquivos](https://drive.google.com/file/d/1cU3-epw-LDAFtLMVbRNhLQkq8Rb2VVzC/view?usp=drive_link)
+Veja o projeto aqui no git, branch `semana4`
 
 ### Vídeo 20
 [Carrinho Controller](https://drive.google.com/file/d/1bV-u7gvS_JJcl8CwCNyJoYchVkdSrx-o/view?usp=drive_link)
