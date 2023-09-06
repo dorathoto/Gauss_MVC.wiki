@@ -5,6 +5,12 @@
 ### Vídeo 11 -  conteúdo
 [Itens carrinho](https://drive.google.com/file/d/1d0ZrOUvBaxMKksoY86UxquGv8yLm3PEC/view?usp=drive_link)
 
+### Vídeo 12
+Sessão não é recomendado para web. internet é Stateless
+Veja mais em:
+https://www.alura.com.br/artigos/morte-a-sessao-entenda-esse-tal-de-stateless-session-com-tokens
+
+
 ### Vídeo 17
 [Carrinho](https://drive.google.com/file/d/1cU3-epw-LDAFtLMVbRNhLQkq8Rb2VVzC/view?usp=drive_link)
 
