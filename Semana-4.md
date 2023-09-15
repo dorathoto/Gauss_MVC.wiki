@@ -23,3 +23,12 @@ Veja o projeto aqui no git, branch `semana4`
 
 ### Vídeo 23
 [View Component](https://drive.google.com/file/d/1aFQXCwyJMK7snqzCWBC5aTlnwR7kXX43/view?usp=drive_link)
+
+### Vídeo 25
+[TagHelper](https://drive.google.com/file/d/1cDeRjr8Q4UAEAQH9z_xDAEPFgOMcqxXC/view?usp=drive_link)
+
+### Vídeo 30
+[Ajuda List](https://drive.google.com/file/d/1bCu8bLM2Efw9_U8Ysqk9cZ0ZntHnxEEq/view?usp=drive_link)
+
+### Vídeo 31
+[Exibe Lanche](https://drive.google.com/file/d/1ahGVX_6e_9nfYRjl03HQrKgwufZZ0Dx-/view?usp=drive_link)
