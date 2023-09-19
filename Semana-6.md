@@ -1,5 +1,7 @@
 # Observações e conteúdos referente a semana 6
 
+Assista todos os vídeos e vá copiando os códigos, depois fará sentido e você poderá testar tudo.
+
 
 ## Capítulo 5
 
@@ -17,7 +19,7 @@
 [Pedido Controller.zip](https://drive.google.com/file/d/1dnLXJAZqfWy0Jw0AF5zV3Sq_33xsbVX_/view?usp=drive_link)
 
 ### Vídeo 5
-[Checkout.zip](https://drive.google.com/file/d/1eCYWEdjlN0V0BfPwQ1stotzA05REVtQW/view?usp=drive_link)
+[Checkout.cshtml](https://drive.google.com/file/d/1eCYWEdjlN0V0BfPwQ1stotzA05REVtQW/view?usp=drive_link)
 
 ### Vídeo 6
 [Action Checkout.cs](https://drive.google.com/file/d/1dJZ68x9RPCbPxRm1gBieacyDKtpPkXtk/view?usp=drive_link)
