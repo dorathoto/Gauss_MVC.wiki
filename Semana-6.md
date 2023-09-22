@@ -38,7 +38,7 @@ e também uma formatação para string de um decimal, `ToString("C2") `converte 
 
 ----------
 
-## Capítulo 6
+## Capítulo 6 -  Identity Autenticação e Autorização
 
 ## Autorização e Identificação#
 
@@ -47,3 +47,8 @@ e também uma formatação para string de um decimal, `ToString("C2") `converte 
 **Autenticação**: A autenticação é o processo que verifica se a identificação fornecida pelo usuário é válida. Isso geralmente é feito solicitando uma senha, um código PIN, uma impressão digital, ou algum outro fator de autenticação, como um cartão de acesso. A autenticação é a segunda etapa e confirma que o usuário é realmente quem alega ser.
 
 **Autorização**: A autorização ocorre após a autenticação bem-sucedida. É o processo pelo qual o sistema determina quais ações ou recursos um usuário autenticado tem permissão para acessar ou executar. Isso envolve a atribuição de privilégios específicos ao usuário, com base em sua identidade e função.
+
+
+Sobre o Identity no ASP.NET
+[https://learn.microsoft.com/pt-br/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio](https://learn.microsoft.com/pt-br/aspnet/core/security/authentication/identity?view=aspnetcore-7.0&tabs=visual-studio)
+
