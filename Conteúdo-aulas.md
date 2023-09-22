@@ -77,3 +77,22 @@ public class MeuContexto : DbContext
 
 Vídeo 11 ele faz o seed via migration, não é a melhor forma e ainda mais com a opção down dele de 'Delete  from categoria'
 
+
+-----------
+Aula 24/09
+
+Primeira parte sobre Pedidos Ajustando o Modelo é tranquilo.
+Controller não crud, com Regra de negócio.
+
+Comandos: `foreach`, passagem de model pra view, criação de controler/model/migrations
+`ModelState.AddModelError`, `ModelState.IsValid` 
+`((decimal)ViewBag.TotalPedido).ToString("C2")`
+
+## Autorização e Identificação#
+
+**Identificação**: A identificação é o processo pelo qual um usuário afirma ser quem ele diz ser. Isso geralmente envolve fornecer um identificador exclusivo, como um nome de usuário, endereço de e-mail, número de identificação, etc. No contexto de segurança, a identificação é a primeira etapa para determinar a identidade de um usuário, mas ela por si só não garante que o usuário seja quem diz ser.
+
+**Autenticação**: A autenticação é o processo que verifica se a identificação fornecida pelo usuário é válida. Isso geralmente é feito solicitando uma senha, um código PIN, uma impressão digital, ou algum outro fator de autenticação, como um cartão de acesso. A autenticação é a segunda etapa e confirma que o usuário é realmente quem alega ser.
+
+**Autorização**: A autorização ocorre após a autenticação bem-sucedida. É o processo pelo qual o sistema determina quais ações ou recursos um usuário autenticado tem permissão para acessar ou executar. Isso envolve a atribuição de privilégios específicos ao usuário, com base em sua identidade e função.
+
