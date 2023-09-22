@@ -27,6 +27,11 @@ Assista todos os vídeos e vá copiando os códigos, depois fará sentido e voc�
 ### Vídeo 7
 [CheckoutCompleto.zip](https://drive.google.com/file/d/1dQLYuQtOlhVOO-7KtQd4Dj7irpg80z6H/view?usp=drive_link)
 
+Ele utilizou um cast para converter:
+`((decimal)ViewBag.TotalPedido).ToString("C2")`
+e também uma formatação para string de um decimal, `ToString("C2") `converte em dinheiro;
+
+
 ### Vídeo 8
 [LayoutAlternativo.zip](https://drive.google.com/file/d/1dP7zQqVGlATGYk4hgAf7b_FEMjhwmIPH/view?usp=drive_link)
 
@@ -34,3 +39,11 @@ Assista todos os vídeos e vá copiando os códigos, depois fará sentido e voc�
 ----------
 
 ## Capítulo 6
+
+## Autorização e Identificação#
+
+**Identificação**: A identificação é o processo pelo qual um usuário afirma ser quem ele diz ser. Isso geralmente envolve fornecer um identificador exclusivo, como um nome de usuário, endereço de e-mail, número de identificação, etc. No contexto de segurança, a identificação é a primeira etapa para determinar a identidade de um usuário, mas ela por si só não garante que o usuário seja quem diz ser.
+
+**Autenticação**: A autenticação é o processo que verifica se a identificação fornecida pelo usuário é válida. Isso geralmente é feito solicitando uma senha, um código PIN, uma impressão digital, ou algum outro fator de autenticação, como um cartão de acesso. A autenticação é a segunda etapa e confirma que o usuário é realmente quem alega ser.
+
+**Autorização**: A autorização ocorre após a autenticação bem-sucedida. É o processo pelo qual o sistema determina quais ações ou recursos um usuário autenticado tem permissão para acessar ou executar. Isso envolve a atribuição de privilégios específicos ao usuário, com base em sua identidade e função.
