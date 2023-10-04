@@ -1,0 +1,2 @@
+## AREA
+é muito comum para criar sub-setores no site..Ex: temos um e-commerce e precisamos criar uma área especifica para o Administradores do sistema, ver os pedidos, etc, melhor forma de separar é com `area` porém não é a unica forma, poderiamos apenas fazendo uma rota especifica.
