@@ -25,6 +25,11 @@ Nessa aula eu tbm adicionei o identity no `AppDbContext.cs`, no `Startup.cs`, cr
 E ai o ISeedxxxx.cs funcionou perfeitamente. Foi um commit bem grande (16 arquivos) [ver commit](https://github.com/dorathoto/Gauss_MVC/commit/eca9f6ece40635afc54b39a66f5c2ccb047c58a7)
 
 
+## Vídeo aula 6
+Nessa aula descobri que tinha faltado o `app.UseAuthentication();` no startup.cs provavelmente ele já tinha falado, mas quando fui executar não funcionava, adicionei nessa aula :-P
+
+[Veja o commit aqui](https://github.com/dorathoto/Gauss_MVC/commit/76136c9353a759017c6dabb662259368b74f641a)
+Todo projeto dele pode ser baixo no link abaixo, ou utilize o meu projeto (que possue comentários e outras dicas)
 
 [video6.zip](https://drive.google.com/file/d/1aBME6e52bKQmSup4gnnHZGEirbdBvDT8/view?usp=drive_link)
 
